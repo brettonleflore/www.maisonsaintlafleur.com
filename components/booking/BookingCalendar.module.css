@@ -1,0 +1,108 @@
+.wrap {
+  font-family: var(--font-body), Georgia, serif;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.navBtn {
+  background: none;
+  border: 1px solid var(--surface-line);
+  padding: 6px 14px;
+  cursor: pointer;
+  font-family: var(--font-display), Georgia, serif;
+  font-style: italic;
+  font-size: 14px;
+  color: var(--ink);
+}
+
+.navBtn:hover {
+  border-color: var(--brass);
+}
+
+.months {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+@media (min-width: 640px) {
+  .months {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.monthLabel {
+  font-family: var(--font-display), Georgia, serif;
+  font-style: italic;
+  font-size: 18px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 3px;
+}
+
+.blank {
+  aspect-ratio: 1;
+}
+
+.day {
+  aspect-ratio: 1;
+  border: 1px solid transparent;
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.day:hover:not(.disabled) {
+  border-color: var(--brass);
+}
+
+.disabled {
+  color: var(--ink-soft);
+  opacity: 0.35;
+  cursor: not-allowed;
+  text-decoration: line-through;
+}
+
+.inRange {
+  background: color-mix(in srgb, var(--brass) 18%, var(--surface));
+}
+
+.selected {
+  background: var(--brass);
+  color: var(--bg);
+}
+
+.hint {
+  margin-top: 16px;
+  font-size: 14px;
+  color: var(--ink-soft);
+  text-align: center;
+}
+
+.error {
+  color: #a33;
+  font-size: 13px;
+  margin-bottom: 12px;
+}

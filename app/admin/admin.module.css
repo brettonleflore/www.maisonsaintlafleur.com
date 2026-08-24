@@ -1,0 +1,151 @@
+.page {
+  min-height: 100vh;
+  background: var(--bg);
+  padding: 32px clamp(16px, 4vw, 48px) 80px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--surface-line);
+}
+
+.header h1 {
+  font-family: var(--font-display), serif;
+  font-style: italic;
+  font-size: 28px;
+}
+
+.logoutBtn {
+  background: none;
+  border: 1px solid var(--surface-line);
+  padding: 8px 16px;
+  cursor: pointer;
+  color: var(--ink-soft);
+  font-size: 14px;
+}
+
+.grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: 1fr;
+  max-width: 900px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--surface-line);
+  padding: 24px;
+}
+
+.card h2 {
+  font-family: var(--font-display), serif;
+  font-style: italic;
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+.field input {
+  padding: 8px 10px;
+  border: 1px solid var(--surface-line);
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 14px;
+  min-width: 140px;
+}
+
+.btn {
+  padding: 8px 16px;
+  border: 1px solid var(--brass);
+  background: var(--brass);
+  color: var(--bg);
+  cursor: pointer;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btnLine {
+  padding: 8px 16px;
+  border: 1px solid var(--brass);
+  cursor: pointer;
+  font-size: 14px;
+  white-space: nowrap;
+  background: transparent;
+  color: var(--ink);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.table th {
+  text-align: left;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--surface-line);
+}
+
+.table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--surface-line);
+  color: var(--ink);
+}
+
+.tag {
+  display: inline-block;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 2px 8px;
+  border: 1px solid var(--surface-line);
+  color: var(--ink-soft);
+}
+
+.error {
+  color: #a33;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.muted {
+  color: var(--ink-soft);
+  font-size: 13px;
+}
+
+.deleteBtn {
+  background: none;
+  border: none;
+  color: var(--berry, #a33);
+  cursor: pointer;
+  font-size: 13px;
+  text-decoration: underline;
+}

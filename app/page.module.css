@@ -1,0 +1,378 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: var(--botanical);
+  color: #f6efe1;
+  padding: clamp(90px, 14vw, 160px) 0 clamp(70px, 10vw, 120px);
+  min-height: min(88vh, 900px);
+  display: flex;
+  align-items: flex-end;
+}
+
+.heroImage {
+  object-fit: cover;
+  object-position: 50% 30%;
+  z-index: 0;
+}
+
+.heroScrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    180deg,
+    rgba(15, 23, 18, 0.35) 0%,
+    rgba(15, 23, 18, 0.25) 40%,
+    rgba(15, 23, 18, 0.88) 100%
+  );
+}
+
+.heroInner {
+  position: relative;
+  z-index: 2;
+  max-width: 720px;
+}
+
+.heroKicker {
+  display: block;
+  color: var(--brass-bright);
+  margin-bottom: 20px;
+}
+
+.heroTitle {
+  font-size: clamp(48px, 8vw, 98px);
+  line-height: 0.98;
+  font-style: italic;
+  font-weight: 500;
+}
+
+.heroDek {
+  margin-top: 26px;
+  font-size: 20px;
+  max-width: 46ch;
+  opacity: 0.85;
+  font-style: italic;
+}
+
+.heroActions {
+  margin-top: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.heroActions .btn-line {
+  border-color: rgba(246, 239, 225, 0.5);
+  color: #f6efe1;
+}
+.heroActions .btn-line:hover {
+  background: #f6efe1;
+  color: var(--botanical);
+}
+
+.heroStats {
+  margin-top: 56px;
+  display: flex;
+  gap: clamp(24px, 5vw, 56px);
+  flex-wrap: wrap;
+  border-top: 1px solid rgba(246, 239, 225, 0.2);
+  padding-top: 24px;
+}
+
+.heroStat b {
+  display: block;
+  font-family: var(--font-display), Georgia, serif;
+  font-size: 26px;
+  font-style: italic;
+  color: var(--brass-bright);
+}
+
+.heroStat span {
+  font-size: 12.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+
+.letter {
+  padding: clamp(64px, 9vw, 110px) 0;
+}
+
+.letterGrid {
+  display: grid;
+  gap: 40px;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 800px) {
+  .letterGrid {
+    grid-template-columns: 0.9fr 1.4fr;
+    align-items: start;
+  }
+}
+
+.letterStand {
+  font-size: clamp(26px, 3.4vw, 34px);
+  font-style: italic;
+  font-weight: 400;
+}
+
+.letterBody p + p {
+  margin-top: 20px;
+}
+
+.letterBody p:first-child::first-letter {
+  font-family: var(--font-display), Georgia, serif;
+  font-size: 76px;
+  font-weight: 600;
+  float: left;
+  line-height: 0.78;
+  padding: 8px 12px 0 0;
+  color: var(--brass);
+}
+
+.section {
+  padding: clamp(56px, 8vw, 100px) 0;
+}
+
+.sectionHead {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: clamp(32px, 5vw, 52px);
+  flex-wrap: wrap;
+}
+
+.sectionTitle {
+  font-size: clamp(32px, 4.6vw, 50px);
+  font-style: italic;
+}
+
+.roomGrid {
+  display: grid;
+  gap: 28px;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 780px) {
+  .roomGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.roomCard {
+  border: 1px solid var(--surface-line);
+  background: var(--surface);
+  box-shadow: var(--shadow-soft);
+}
+
+.roomArt {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  background: linear-gradient(160deg, var(--botanical-soft), var(--botanical));
+  color: var(--blush);
+  overflow: hidden;
+}
+
+.roomArtLabel {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  font-family: var(--font-display), Georgia, serif;
+  font-style: italic;
+  color: #f6efe1;
+  font-size: 15px;
+  opacity: 0.8;
+}
+
+.roomBody {
+  padding: 24px;
+}
+
+.roomBody h3 {
+  font-size: 24px;
+  font-style: italic;
+}
+
+.roomBed {
+  display: block;
+  margin-top: 4px;
+  font-size: 12.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--brass);
+}
+
+.roomBody p {
+  margin-top: 14px;
+  color: var(--ink-soft);
+  font-size: 16px;
+}
+
+.courtyardBanner {
+  position: relative;
+  height: clamp(240px, 36vw, 420px);
+  overflow: hidden;
+}
+
+.courtyardCaption {
+  position: absolute;
+  left: clamp(20px, 5vw, 64px);
+  bottom: 28px;
+  color: #f6efe1;
+}
+
+.courtyardCaption p {
+  margin-top: 8px;
+  font-family: var(--font-display), Georgia, serif;
+  font-style: italic;
+  font-size: clamp(19px, 2.4vw, 26px);
+}
+
+.testimonials {
+  background: var(--surface);
+  border-top: 1px solid var(--surface-line);
+  border-bottom: 1px solid var(--surface-line);
+}
+
+.celebrate {
+  margin-top: clamp(40px, 6vw, 64px);
+  display: grid;
+  gap: 28px;
+  grid-template-columns: 1fr;
+  align-items: center;
+  border-top: 1px solid var(--surface-line);
+  padding-top: clamp(32px, 5vw, 48px);
+}
+
+@media (min-width: 780px) {
+  .celebrate {
+    grid-template-columns: 0.8fr 1fr;
+  }
+}
+
+.celebrateArt {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+}
+
+.celebrateText {
+  font-family: var(--font-display), Georgia, serif;
+  font-style: italic;
+  font-size: clamp(20px, 2.6vw, 28px);
+  color: var(--ink);
+  max-width: 24ch;
+}
+
+.testimonialGrid {
+  display: grid;
+  gap: 32px;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 780px) {
+  .testimonialGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.testimonial blockquote {
+  font-family: var(--font-display), Georgia, serif;
+  font-style: italic;
+  font-size: 21px;
+  line-height: 1.45;
+}
+
+.testimonial cite {
+  display: block;
+  margin-top: 16px;
+  font-style: normal;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.neighborhood {
+  position: relative;
+  overflow: hidden;
+  background: var(--botanical);
+  color: #f6efe1;
+}
+
+.neighborhoodInner {
+  position: relative;
+  display: grid;
+  gap: 40px;
+  grid-template-columns: 1fr;
+  padding: clamp(56px, 8vw, 100px) 0;
+}
+
+@media (min-width: 800px) {
+  .neighborhoodInner {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+}
+
+.neighborhood h2 {
+  color: #f6efe1;
+  font-size: clamp(30px, 4.4vw, 44px);
+  font-style: italic;
+}
+
+.neighborhood p {
+  margin-top: 18px;
+  opacity: 0.82;
+  max-width: 52ch;
+}
+
+.neighborhoodList {
+  list-style: none;
+  display: grid;
+  gap: 14px;
+}
+
+.neighborhoodList li {
+  display: flex;
+  gap: 14px;
+  align-items: baseline;
+  border-top: 1px solid rgba(246, 239, 225, 0.18);
+  padding-top: 14px;
+  font-size: 15px;
+}
+
+.neighborhoodList b {
+  font-family: var(--font-display), Georgia, serif;
+  color: var(--brass-bright);
+  font-style: italic;
+  min-width: 90px;
+}
+
+.bookBand {
+  padding: clamp(60px, 9vw, 110px) 0;
+  text-align: center;
+}
+
+.bookBand h2 {
+  font-size: clamp(32px, 5vw, 52px);
+  font-style: italic;
+  max-width: 20ch;
+  margin: 0 auto;
+}
+
+.bookBand p {
+  margin: 18px auto 0;
+  max-width: 50ch;
+  color: var(--ink-soft);
+}
+
+.bookActions {
+  margin-top: 32px;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}

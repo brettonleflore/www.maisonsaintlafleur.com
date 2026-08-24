@@ -1,0 +1,79 @@
+.flow {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: 20px;
+  border-top: 1px solid var(--surface-line);
+}
+
+.summary {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 15px;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  color: var(--ink-soft);
+}
+
+.total {
+  color: var(--ink);
+  font-family: var(--font-display), Georgia, serif;
+  font-style: italic;
+  font-size: 20px;
+  padding-top: 8px;
+  border-top: 1px dotted var(--surface-line);
+}
+
+.row2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+@media (max-width: 480px) {
+  .row2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-family: var(--font-display), Georgia, serif;
+  font-style: italic;
+  font-size: 15px;
+  color: var(--ink-soft);
+}
+
+.field input,
+.field textarea {
+  font-family: var(--font-body), Georgia, serif;
+  font-size: 16px;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--surface-line);
+  border-radius: 2px;
+  padding: 10px 12px;
+  font-style: normal;
+}
+
+.hint {
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+.error {
+  color: #a33;
+  font-size: 14px;
+}
