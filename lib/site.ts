@@ -39,8 +39,8 @@ export const rooms = [
     description:
       "Bohemian and whimsical, with an easy, collected charm and room enough for a crowd.",
     detail:
-      "Dark botanical wallpaper, a gallery of found frames, and a low brass bar cart give this room the feeling of a well-loved Marigny parlor — playful, layered, unmistakably New Orleans.",
-    image: "",
+      "A hand-carved bone inlay bed imported from India anchors one side of the room; the other belongs to “Hushed Hours,” a sculptural daybed set against botanical wallpaper. Two distinct beds, one playful, layered room — unmistakably New Orleans.",
+    image: "/images/bedroom-wagon-wheel.jpg",
   },
   {
     slug: "bonus-room",
